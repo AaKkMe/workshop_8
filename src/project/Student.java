@@ -1,12 +1,30 @@
 package project;
 
 public class Student {
-	String name;
-	int age;
+	private String name;
+	private int age;
 	
 	Student(int age, String name){
-		this.age = age;
+		this.setAge(age);
+		this.setName(name);
+	}
+
+	public String getName() {
+		return name;
+	}
+
+	public void setName(String name) {
 		this.name = name;
 	}
+
+	public int getAge() {
+		return age;
+	}
+
+	public void setAge(int age) {
+		this.age = age;
+	}
+	
+	
 
 }
